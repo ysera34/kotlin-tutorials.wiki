@@ -1,7 +1,8 @@
 ## loop range
+`
 in Java : for(int i = 1; i < 10; i++)
 in Kotlin : for(i in 2..9)
-
+`
 in Java : for(int i = 10; i > 1; i--)
 in Kotlin : for(i in 2 downTo 9)
 
