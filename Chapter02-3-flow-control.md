@@ -8,11 +8,11 @@
 * in Java : `for(int i = 10; i > 1; i--)`
 * in Kotlin : `for(i in 2 downTo 9)`
 
-**3,5,7,9**
+**1 < i < 10 i + 2 //3,5,7,9**
 * in Java : `for(int i = 3; i < 10; i + 2)`
 * in Kotlin : `for(i in 2..9 step 2)`
 
-**10,8,6,4,2**
+**11 < i < 1 i - 2 //10,8,6,4,2**
 * in Java : `for(int i = 10; i > 0; i - 2)`
 * in Kotlin : `for(i in 10 downTo 1 step 2)`
 
