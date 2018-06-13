@@ -1,8 +1,10 @@
 ## loop range
 
+_1 < i < 10_
 * in Java : `for(int i = 1; i < 10; i++)`
 * in Kotlin : `for(i in 2..9)`
 
+_10 < i < 1_
 * in Java : `for(int i = 10; i > 1; i--)`
 * in Kotlin : `for(i in 2 downTo 9)`
 
