@@ -5,12 +5,12 @@ fun add(x: Int, y: Int): Int {
 }
 ```
 
-반납 자료형을 생략, 블록 {}과 return을 생략
+* 반납 자료형을 생략, 블록 {}과 return을 생략
 ```KOTLIN
 fun add(x:Int, y: Int) = x + y
 ```
 
-람다식을 변수에 저장할 수 있고, 이 변수는 일반 함수처럼 사용
+* 람다식을 변수에 저장할 수 있고, 이 변수는 일반 함수처럼 사용
 ```KOTLIN
 // { arg1: type1, arg2: type2 -> expression }
 var add = { x: Int, y: Int -> x + y }
@@ -37,29 +37,44 @@ button.setOnClickListener({ v: View? ->
     // click
 })
 ```
+
+* 메서드 호출 시 맨 뒤에 전달되는 인수가 람다식인 경우에는 람다식을 괄호 밖으로 뺄 수 있음.
 ```KOTLIN
 button.setOnClickListener() { v: View? ->
     // click
 }
 ```
+
+* 람다가 어떤 메서드의 유일한 인수인 경우에는 메서드의 괄호를 생략 가능
 ```KOTLIN
 button.setOnClickListener { v: View? ->
     // click
 }
 ```
+
+* 컴파일러가 자료형 추론이 가능하면 자료형을 생략 가능
 ```KOTLIN
 button.setOnClickListener { v ->
     // click
 }
 ```
+
+* 인수 `v` 를 사용하지 않는 다면 `_` 대치.
+* 인수가 많은 경우에 꼭 사용하는 인수 이외에는 `_` 기호로 변경하여 잘못 사용하는 것을 방지
+* 함수형 언어의 특징
 ```KOTLIN
 button.setOnClickListener { _ ->
     // click
 }
 ```
+
+* 람다식에서 인수가 하나인 경우에는 이를 아예 생략
+* 블록 내에서 인수를 `it` 로 접근
 ```KOTLIN
 button.setOnClickListener {
     // click
     // it == v
 }
 ```
+
+***
