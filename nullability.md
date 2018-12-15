@@ -2,5 +2,5 @@
 ```KOTLIN
 val a : String // Error
 val a : String = null // Error
-val a : String?= null // Ok
+val a : String? = null // Ok
 ```
