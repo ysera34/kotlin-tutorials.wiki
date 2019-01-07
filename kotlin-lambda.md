@@ -27,7 +27,7 @@ button.setOnClickListener(object: View.OnClickListener {
     override fun onClick(v: View?) {
         // click
     }
-}
+})
 ```
 
 * 구현하는 인터페이스에 구현해야 할 메서드가 하나뿐일 때는 람다식으로 변경 가능
