@@ -1,7 +1,17 @@
 # 명령어 구성
-1. 코틀린 컴파일러로 `jar` 파일 생성 : `kotlinc Lambda.kt -include-runtime -d Lambda.jar` => `Lambda.jar` 생성
-2. `jar`실행 : `java -jar Lambda.jar`
-3. 변환된 `java` `class` 출력 : `javap -p -cp Lambda.jar LambdaKt`
+1. 코틀린 컴파일러로 `jar` 파일 생성
+```BASH
+kotlinc Lambda.kt -include-runtime -d Lambda.jar
+``` 
+=> `Lambda.jar` 생성
+2. `jar`실행
+```BASH
+java -jar Lambda.jar
+```
+3. 변환된 `java` `class` 출력
+```BASH
+javap -p -cp Lambda.jar LambdaKt
+```
 
 ***
 
