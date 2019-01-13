@@ -70,8 +70,10 @@ val sum7_2 = {a: Int, b: Int -> a + b; println(a + b)}
 ```
 
 2. `javap -p -cp Lambda.jar LambdaKt` 로 `java class` 출력
-```JAVA
+```BASH
 Compiled from "Lambda.kt"
+```
+```JAVA
 public final class LambdaKt {
   private static final kotlin.jvm.functions.Function2<java.lang.Integer, java.lang.Integer, java.lang.Integer> sum3_1;
   private static final kotlin.jvm.functions.Function2<java.lang.Integer, java.lang.Integer, java.lang.Integer> sum3_2;
