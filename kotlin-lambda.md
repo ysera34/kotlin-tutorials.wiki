@@ -7,8 +7,8 @@ fun add(x: Int, y: Int): Int {
 
 * 반납 자료형을 생략, 블록 {}과 return을 생략
 ```KOTLIN
-fun add(x:Int, y: Int) = x + y
-val add = fun(x:Int, y: Int) = x + y
+fun add(x: Int, y: Int) = x + y
+val add = fun(x: Int, y: Int) = x + y
 ```
 
 * 람다식을 변수에 저장할 수 있고, 이 변수는 일반 함수처럼 사용
